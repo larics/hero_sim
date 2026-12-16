@@ -9,3 +9,4 @@ windows:
       panes:
         - ros2 launch hero_sim sim.launch.py
         - ros2 launch hero_sim octomap.launch.py
+        - sleep 5; ros2 run hero_mrs waypoint_leader.py --ros-args -p path_file:=$(ros2 pkg prefix hero_mrs)/share/hero_mrs/config/leader_path.yaml -p cf_name:=cf_1 -p wait:=true -p wait_time:=2.0
